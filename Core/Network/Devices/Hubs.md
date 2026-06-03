@@ -1,0 +1,3 @@
+Hubs are devices that connect different devices using cables, they operate on the first layer as they do not understand mac addresses, they have two types, one type will receive the data and amplify it to transmit, and the other type transmits it as is, hubs receive data from one port and send it to every other port except the one it came from, so this causes performance loss, security concerns and it will keep devices that aren't involved in a communication busy.
+
+Hence why the use of [[Switches]] is advised.

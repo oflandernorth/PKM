@@ -1,0 +1,9 @@
+{
+  "id": "gitea-sync",           
+  "name": "Gitea Sync",         
+  "version": "1.0.0",           
+  "minAppVersion": "0.15.0",    
+  "description": "Pushes my obsidian PKM to my gitea",         
+  "author": "Oflandernorth",              
+  "isDesktopOnly": false        
+}
